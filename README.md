@@ -1,6 +1,6 @@
 # First_Repository
-This is my first Reopsitory
-Second branch
+This is my first Reopsitor
+
 <br>
 By-Cahal Agarwalla
 
